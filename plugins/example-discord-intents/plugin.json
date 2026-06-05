@@ -1,0 +1,11 @@
+{
+  "name": "@tsundere/plugin-discord-intents",
+  "displayName": "Discord Intent Analyzer",
+  "description": "Example plugin for Discord intent diagnostics.",
+  "version": "0.1.0",
+  "author": "TsundereLang",
+  "category": "discord",
+  "entry": "src/index.ts",
+  "hooks": ["diagnostics:discord", "language-server:hover"],
+  "keywords": ["discord", "intents", "diagnostics"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@tsundere/plugin-protect",
+  "displayName": "Tsundere Protect",
+  "description": "Example compiler plugin for protected Node.js builds.",
+  "version": "0.1.0",
+  "author": "TsundereLang",
+  "category": "compiler",
+  "entry": "src/index.ts",
+  "hooks": ["compiler:beforeEmit", "compiler:afterEmit"],
+  "keywords": ["protect", "fingerprint", "obfuscation"]
+}

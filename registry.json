@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "protect",
+      "name": "@tsundere/plugin-protect",
+      "displayName": "Tsundere Protect",
+      "category": "compiler",
+      "description": "Example protection plugin entry for protected Node.js builds.",
+      "repository": "https://github.com/TsundereLang/tsundere-plugins/tree/main/plugins/example-protect",
+      "keywords": ["protect", "fingerprint", "build"]
+    },
+    {
+      "id": "discord-intents",
+      "name": "@tsundere/plugin-discord-intents",
+      "displayName": "Discord Intent Analyzer",
+      "category": "discord",
+      "description": "Example Discord diagnostics plugin for intent warnings.",
+      "repository": "https://github.com/TsundereLang/tsundere-plugins/tree/main/plugins/example-discord-intents",
+      "keywords": ["discord", "intents", "diagnostics"]
+    }
+  ]
+}
